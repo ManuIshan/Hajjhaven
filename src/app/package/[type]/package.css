@@ -1,0 +1,83 @@
+.package-page{
+background:#0d0d0d;
+color:white;
+padding:120px 20px;
+}
+
+.package-title{
+font-family:'Cormorant Garamond',serif;
+font-size:56px;
+margin-bottom:20px;
+}
+
+.package-desc{
+color:#9b9b9b;
+line-height:1.7;
+margin-bottom:25px;
+}
+
+.package-subtitle{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.package-list{
+padding-left:20px;
+margin-bottom:35px;
+}
+
+.package-list li{
+margin-bottom:10px;
+color:#9b9b9b;
+}
+
+.package-image{
+width:420px;
+margin-top:30px;
+border-radius:6px;
+}
+
+.package-card{
+background:#1a1a1a;
+padding:40px;
+border-radius:8px;
+}
+
+.package-card h4{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.package-card p{
+color:#9b9b9b;
+margin-bottom:20px;
+}
+
+.package-price{
+font-size:50px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:20px;
+}
+
+.package-card ul{
+padding-left:20px;
+margin-bottom:30px;
+}
+
+.package-card ul li{
+margin-bottom:10px;
+color:#9b9b9b;
+}
+
+.package-btn{
+width:100%;
+border:1px solid #8b7332 !important;
+background:transparent !important;
+color:white;
+padding:14px;
+border-radius:0;
+}
+
+.package-btn:hover{
+background:#8b7332 !important;
+}

@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.hero6-section{
+background:#0d0d0d;
+padding:120px 20px;
+text-align:center;
+color:white;
+}
+
+.hero6-container{
+max-width:900px;
+margin:auto;
+}
+
+/* HEADING */
+
+.hero6-heading{
+font-family:'Playfair Display', serif;
+font-size:58px;
+font-weight:500;
+line-height:1.2;
+}
+
+.hero6-line{
+width:70px;
+height:2px;
+background:#8b7332 !important;
+margin:25px auto 40px auto;
+}
+
+/* NAVIGATION */
+
+.hero6-navigation{
+display:flex;
+align-items:center;
+justify-content:space-between;
+max-width:450px;
+margin:0 auto 40px auto;
+}
+
+.nav-btn{
+cursor:pointer;
+font-family:'Satoshi',sans-serif;
+color:#bcbcbc;
+}
+
+.nav-divider{
+margin-left:10px;
+color:#8b7332 !important;
+}
+
+.nav-square{
+width:10px;
+height:10px;
+background:#8b7332 !important;
+display:inline-block;
+margin-right:8px;
+}
+
+/* AVATAR */
+
+.hero6-avatar{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+}
+
+/* TEXT */
+
+.hero6-text{
+font-family:'Satoshi',sans-serif;
+font-size:20px;
+line-height:1.8;
+color:#d1d1d1;
+margin:40px auto;
+max-width:750px;
+animation:fadeTestimonial 0.5s ease;
+}
+
+/* SIGNATURE */
+
+.hero6-signature{
+font-family:'Great Vibes',cursive;
+color:#8b7332 !important;
+font-size:32px;
+margin-top:10px;
+}
+
+/* FADE ANIMATION */
+
+@keyframes fadeTestimonial{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero6-heading{
+font-size:42px;
+}
+
+.hero6-text{
+font-size:18px;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero6-heading{
+font-size:28px;
+}
+
+.hero6-avatar{
+width:70px;
+height:70px;
+}
+
+.hero6-navigation{
+max-width:300px;
+}
+
+.hero6-text{
+font-size:16px;
+}
+
+}

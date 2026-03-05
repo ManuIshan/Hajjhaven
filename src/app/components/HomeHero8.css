@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.hero8-section{
+background:#0d0d0d;
+padding:120px 20px;
+color:white;
+}
+
+.hero8-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.hero8-header h2{
+font-family:'Playfair Display', serif;
+font-size:56px;
+font-weight:500;
+margin-bottom:30px;
+}
+
+.hero8-btn{
+background:transparent !important;
+border:1px solid #8b7332 !important;
+color:white !important;
+padding:12px 30px;
+border-radius:0 !important;
+font-family:'Satoshi',sans-serif;
+}
+
+.hero8-btn:hover{
+background:#8b7332 !important;
+}
+
+.blog-card img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.blog-card h3{
+font-family:'Satoshi',sans-serif;
+font-size:22px;
+margin-top:20px;
+margin-bottom:15px;
+}
+
+.blog-meta{
+display:flex;
+justify-content:space-between;
+color:#888;
+font-size:14px;
+border-top:1px solid #222;
+padding-top:15px;
+}
+
+@media(max-width:768px){
+
+.hero8-header h2{
+font-size:36px;
+}
+
+.blog-card img{
+height:320px;
+}
+
+}

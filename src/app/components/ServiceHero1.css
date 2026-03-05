@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.hero3-section {
+  background-color: #0d0d0d;
+  padding: 120px 0;
+  color: #fff;
+}
+
+/* HEADER */
+
+.hero3-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.hero3-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.gold-line-center {
+  width: 80px;
+  height: 2px;
+  background-color: #8b7332;
+  margin: 25px auto 0 auto;
+}
+
+/* CARD */
+
+.service-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.service-card-header h5 {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #d0d0d0;
+}
+
+.arrow-icon {
+  color: #d0d0d0;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.service-card:hover .arrow-icon {
+  color: #8b7332;
+  transform: translate(4px, -4px);
+}
+
+.service-image-wrapper {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.service-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.4s ease;
+}
+
+.service-card:hover .service-image {
+  transform: scale(1.05);
+}
+
+/* BUTTON */
+
+.hero3-button-wrapper {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.service-details-btn {
+  background-color: transparent !important;
+  border: 1px solid #8b7332 !important;
+  padding: 14px 42px;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border-radius: 0;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.service-details-btn:hover {
+  background-color: #a68d45 !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .hero3-header h2 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 991px) {
+
+  .hero3-header h2 {
+    font-size: 36px;
+  }
+
+  .service-image {
+    height: 260px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .hero3-section {
+    padding: 80px 0;
+  }
+
+  .hero3-header h2 {
+    font-size: 26px;
+  }
+
+  .service-image {
+    height: 320px;
+  }
+
+  .service-details-btn {
+    padding: 12px 28px;
+    font-size: 13px;
+  }
+
+}

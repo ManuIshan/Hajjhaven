@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.aboutHero1{
+background:#0d0d0d;
+color:white;
+padding:140px 20px;
+}
+
+
+.aboutHero1-title{
+font-family:'Playfair Display', serif;
+font-size:64px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+
+.aboutHero1-line{
+width:120px;
+height:2px;
+background:#8b7332;
+margin-bottom:25px;
+}
+
+
+.aboutHero1-intro{
+font-family:'Satoshi',sans-serif;
+color:#8c8c8c;
+font-size:16px;
+line-height:1.7;
+margin-bottom:40px;
+max-width:520px;
+}
+
+
+.timeline{
+display:flex;
+flex-direction:column;
+gap:35px;
+}
+
+.timeline-item h4{
+font-family:'Satoshi',sans-serif;
+font-size:18px;
+margin-bottom:10px;
+}
+
+.timeline-item p{
+font-family:'Satoshi',sans-serif;
+color:#8c8c8c;
+font-size:15px;
+line-height:1.6;
+max-width:520px;
+}
+
+/* IMAGE */
+
+.aboutHero1-imageWrapper img{
+width:100%;
+border-radius:8px;
+object-fit:cover;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.aboutHero1-title{
+font-size:46px;
+}
+
+}
+
+@media(max-width:768px){
+
+.aboutHero1{
+padding:100px 20px;
+}
+
+.aboutHero1-title{
+font-size:34px;
+}
+
+.timeline{
+margin-top:30px;
+}
+
+}

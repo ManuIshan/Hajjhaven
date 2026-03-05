@@ -1,0 +1,185 @@
+/* ====== IMPORT FONTS ====== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+body {
+  background-color: #0d0d0d !important;
+}
+
+
+.hero2-top {
+  padding: 150px 0 40px 0;
+  text-align: center;
+  color: #fff !important;
+  animation: fadeInUp 1s ease-out;
+}
+
+.hero2-main-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 35px;
+}
+
+.hero2-book-btn {
+  background: transparent !important;
+  border: 1px solid #8b7332  !important;
+  color: #fff !important;
+
+  padding: 11px 36px !important;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border-radius: 0; 
+  font-weight: 400;
+  display: inline-block;
+  width: auto;
+}
+
+.hero2-book-btn:hover {
+  background-color: #8b7332 !important;
+  border: 1px solid #8b7332 !important;
+}
+
+
+.homehero2-section {
+  padding: 100px 0;
+  color: #fff !important;
+}
+
+.hero2-row {
+  min-height: 650px;
+}
+
+/* IMAGE */
+
+.image-wrapper {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hero2-image {
+  width: 100%; 
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* CONTENT */
+
+.hero2-content {
+  padding-left: 40px;
+}
+
+.hero2-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 1; 
+  margin-bottom: 15px;
+}
+
+.gold-line {
+  width: 80px;
+  height: 2px;
+  background-color: #c6a15b;
+  margin: 20px 0 30px 0;
+}
+
+.hero2-text {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 15px;
+  color: #a5a3a3 !important;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.hero2-btn {
+  margin-top: 20px;
+  background: transparent !important;
+border: 1px solid #8b7332 !important;
+  color: #fff !important;
+  padding: 10px 28px !important;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border-radius: 0;
+  display: inline-block;
+  width: auto; 
+}
+
+.hero2-btn:hover {
+  background-color: #8b7332 !important;
+  border: 1px solid #8b7332 !important;
+}
+
+
+@media (max-width: 1200px) {
+  .hero2-main-heading {
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero2-main-heading {
+    font-size: 48px;
+  }
+
+  .hero2-content {
+    padding-left: 0;
+    margin-top: 40px;
+    text-align: center; 
+  }
+
+  .hero2-heading {
+    font-size: 36px;
+  }
+
+  .gold-line {
+    margin: 20px auto 30px auto; 
+  }
+}
+
+@media (max-width: 576px) {
+
+  .hero2-top {
+    padding: 130px 0 60px 0;
+  }
+
+  .hero2-main-heading {
+    font-size: 32px;
+  }
+
+  .homehero2-section {
+    padding: 70px 0;
+  }
+
+  .hero2-heading {
+    font-size: 26px;
+  }
+
+  .hero2-text {
+    font-size: 12px;
+    line-height: 1;
+  }
+
+  .hero2-book-btn,
+  .hero2-btn {
+    padding: 10px 24px;
+    font-size: 13px;
+    width: auto;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

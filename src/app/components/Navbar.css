@@ -1,0 +1,109 @@
+.hajj-navbar {
+  background-color: #0d0d0d;
+  padding: 12px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.navbar-brand img {
+  height: 35px;
+  width: auto;
+}
+
+.hajj-nav .nav-link {
+  color: #cccccccf !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 16px !important;
+  letter-spacing: 0.3px;
+}
+
+
+
+.hajj-nav .nav-link.active {
+  color: #ffffff !important;
+}
+
+.cart-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #cccccc;
+  font-size: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  margin-right: 16px;
+}
+
+.cart-icon-wrapper:hover {
+  color: #c9a84c;
+}
+
+.cart-icon-wrapper svg {
+  width: 22px;
+  height: 22px;
+}
+
+.contact-btn {
+  background-color: transparent !important;
+  border: 1px solid #8b7332 !important;
+  color: #ffffff !important;
+  padding: 12px 20px !important;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+  border-radius:1px;
+}
+
+.contact-btn:hover {
+  background-color: #8b7332 !important;
+  border-color: #c9a84c !important;
+}
+
+.navbar-toggler {
+  border-color: #c9a84c !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%28201, 168, 76, 1%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+  
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 991px) {
+  .hajj-nav .nav-link {
+    padding: 10px 8px !important;
+    border-bottom: 1px solid #1a1a1a;
+  }
+
+  .right-section {
+    padding: 12px 0 6px 0;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .cart-icon-wrapper {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 34px;
+  
+  }
+
+  .contact-btn {
+    font-size: 13px;
+    padding: 6px 14px !important;
+  }
+}
+.satoshi {
+    font-family: "satoshi", sans-serif;
+}

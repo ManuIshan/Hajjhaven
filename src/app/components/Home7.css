@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.hero7-section{
+background:#0d0d0d;
+padding:120px 20px;
+color:white;
+}
+
+
+.hero7-container{
+max-width:1050px;
+margin:auto;
+}
+
+/* HEADER */
+
+.hero7-header{
+text-align:center;
+margin-bottom:60px;
+}
+
+.hero7-header h2{
+font-family:'Cormorant Garamond',serif;
+font-size:56px;
+font-weight:500;
+line-height:1.2;
+}
+
+.hero7-line{
+width:70px;
+height:2px;
+background:#8b7332 !important;
+margin:20px auto 0;
+}
+
+/* ROW FIX */
+
+.hero7-section .row{
+justify-content:center;
+gap:30px;
+}
+
+/* CARD */
+
+.price-card{
+background:#1b1b1b;
+padding:36px;
+border-radius:4px;
+position:relative;
+max-width:350px;
+width:100%;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+/* PRICE */
+
+.price{
+font-family:'Cormorant Garamond',serif;
+font-size:64px;
+}
+
+/* DIVIDER */
+
+.price-divider{
+height:1px;
+background:#3a3a3a;
+transition:.3s;
+}
+
+.price-card:hover .price-divider{
+background:#8b7332 !important;
+}
+
+/* TITLE */
+
+.price-card h3{
+font-family:'Satoshi',sans-serif;
+font-size:25px;
+padding:10px;
+color:white;
+}
+
+/* PARAGRAPH */
+
+.price-card p{
+font-family:'Satoshi',sans-serif;
+font-size:14px;
+line-height:1.6;
+color:rgb(125,124,124);
+}
+
+/* LIST */
+
+.price-card ul{
+padding-left:18px;
+display:flex;
+flex-direction:column;
+gap:8px;
+}
+
+.price-card ul li{
+font-family:'Satoshi',sans-serif;
+font-size:14px;
+color:rgb(125,124,124);
+}
+
+/* BUTTON */
+
+.price-btn{
+margin-top:auto;
+width:100%;
+background:transparent !important;
+border:1px solid #8b7332 !important;
+color:white;
+border-radius:0 !important;
+padding:10px;
+font-family:'Satoshi',sans-serif;
+transition:.3s;
+}
+
+.price-btn:hover{
+background:#8b7332 !important;
+}
+
+/* TAG */
+
+.price-tag{
+position:absolute;
+top:15px;
+right:15px;
+background:#8b7332 !important;
+padding:4px 10px;
+font-size:11px;
+color:black;
+font-family:'Satoshi',sans-serif;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero7-header h2{
+font-size:40px;
+}
+
+.price{
+font-size:48px;
+}
+
+}
+
+@media(max-width:768px){
+
+.price-card{
+max-width:420px;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero7-section{
+padding:80px 20px;
+}
+
+.hero7-header h2{
+font-size:28px;
+}
+
+.price{
+font-size:46px;
+}
+
+.price-card{
+max-width:90%;
+}
+
+}

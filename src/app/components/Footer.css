@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.footer-section{
+background:#111;
+padding:110px 20px;
+color:white;
+font-family:'Playfair Display', serif;
+animation: fadeIn 1s ease-out;
+}
+
+.footer-row{
+align-items:flex-start;
+}
+
+/* LOGO */
+
+.footer-logo{
+height:40px;
+margin-bottom:20px;
+}
+
+/* DESCRIPTION */
+
+.footer-desc{
+color:#9a9a9a;
+font-size:14px;
+line-height:1.6;
+max-width:320px;
+}
+
+/* IMAGE */
+
+.footer-image{
+width:100%;
+max-width:280px;
+margin-top:20px;
+border-radius:4px;
+}
+
+/* CREDIT */
+
+.footer-credit{
+margin-top:12px;
+font-size:13px;
+color:#9a9a9a;
+}
+
+.footer-credit span{
+color:#8b7332;
+}
+
+/* LINKS */
+
+.footer-links{
+list-style:none;
+padding:0;
+margin-top:120px;
+}       
+
+.footer-links li{
+display:flex;
+align-items:center;
+gap:6px;
+margin-bottom:10px;
+font-size:14px;
+color:#9a9a9a;
+cursor:pointer;
+transition:.3s;
+}
+
+.footer-links li svg{
+font-size:12px;
+color:#8b7332;
+}
+
+.footer-links li:hover{
+color:#8b7332;
+}
+
+/* ADDRESS */
+
+.footer-address{
+color:#8a8a8a;
+font-size:14px;
+line-height:1.6;
+margin-top: 70px;
+}
+
+/* SOCIAL */
+
+.footer-social{
+display:flex;
+gap:15px;
+margin-top:10px;
+}
+
+.footer-social svg{
+font-size:17px;
+color:#9a9a9a;
+cursor:pointer;
+transition:.3s;
+}
+
+.footer-social svg:hover{
+color:#8b7332;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.footer-row{
+row-gap:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.footer-section{
+text-align:center;
+}
+
+.footer-desc{
+margin:auto;
+}
+
+.footer-image{
+margin:auto;
+}
+
+.footer-social{
+justify-content:center;
+}
+
+}

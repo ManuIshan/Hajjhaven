@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0d0d0d;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInUp 1s ease-out;
+}
+
+.hero-tagline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(150, 148, 148, 0.981) !important;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.2px;
+  margin-top: 110px!important;
+  z-index: 2;
+}
+
+.hero-tagline::before {
+  content: '';
+  display: inline-block;
+  width: 35px !important;
+  height: 1px;
+  background-color: #c9a84c;
+}
+
+.hero-logo-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 1;
+  margin-top: 30px;
+}
+
+.hero-logo-wrapper img {
+  width: 100%;
+  max-width: 1400px;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.hero-center-image-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 15%;
+  transform: translate(-50%, -50%);
+  width: 95%;
+  max-width: 1000px;
+  z-index: 3;
+  border-radius: 6px;
+}
+
+.hero-center-image-wrapper img {
+  width: 100%;
+  display: block;
+  object-fit: scale-down;
+  height: 400px;
+}
+
+.hero-bottom-row {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0px 20px;
+  margin-top: 130px;
+  z-index: 4;
+  gap: 40px;
+}
+
+.hero-bottom-left,
+.hero-bottom-right {
+  max-width: 380px;
+  flex: 1 1 320px;
+}
+
+.hero-bottom-left h3,
+.hero-bottom-right h3 {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: gray;
+  margin-bottom: 14px;
+  line-height: 1.35;
+}
+
+.hero-bottom-left p,
+.hero-bottom-right p {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #aaaaaa;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1100px) {
+  .hero-center-image-wrapper {
+    width: 38%;
+    transform: translate(-50%, -28%);
+  }
+
+  .hero-bottom-row {
+    padding: 0 40px;
+    margin-top: -30px;
+  }
+}
+
+/* Mid breakpoint improvements */
+@media (max-width: 1024px) {
+  .hero-logo-wrapper img {
+    max-width: 1100px;
+  }
+
+  .hero-center-image-wrapper {
+    width: 40%;
+    max-width: 420px;
+  }
+
+  .hero-tagline::before {
+    width: 28px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-tagline {
+    margin-top: 90px;
+    font-size: 13px;
+  }
+
+  .hero-center-image-wrapper {
+    position: relative;
+    top: unset;
+    left: unset;
+    transform: none;
+    width: 85%;
+    max-width: 100%;
+    margin: -20px auto 0 auto;
+    display: block;
+  }
+
+  .hero-logo-wrapper img {
+    max-width: 100%;
+  }
+
+  .hero-bottom-row {
+    flex-direction: column;
+    padding: 0 24px;
+    margin-top: 24px;
+    gap: 28px;
+  }
+
+  .hero-bottom-left,
+  .hero-bottom-right {
+    max-width: 100%;
+  }
+
+  .hero-bottom-left h3,
+  .hero-bottom-right h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-tagline {
+    font-size: 12px;
+    margin-top: 50px !important;
+  }
+
+  .hero-bottom-row {
+    padding: 0 18px;
+    margin-top: 10px !important;
+  }
+
+  .hero-bottom-left h3,
+  .hero-bottom-right h3 {
+    font-size: 14px;
+  }
+.hero-logo-wrapper img {
+  margin-top: 0px;
+  width: 90%;
+    }
+    .hero-center-image-wrapper img{
+      margin-top: 50px;
+    }
+  .hero-bottom-left p,
+  .hero-bottom-right p {
+    margin-top: 10px !important;
+    font-size: 12px;
+  }
+
+  .hero-tagline::before {
+    width: 20px !important;
+  }
+
+  .hero-bottom-row h3{
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  .hero-bottom-left,
+  .hero-bottom-right {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
